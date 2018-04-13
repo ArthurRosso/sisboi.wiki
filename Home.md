@@ -8,4 +8,9 @@
 * [Softwares semelhantes](Softwares-Semelhantes)  
 
 ### Especificação de Casos de Uso
-* [CdU001 - Especificação Do Caso De Uso](CdU001-Especificação-Do-Caso-De-Uso)
+* [Modelo](CdU001-Especificação-Do-Caso-De-Uso)
+* [CdU001 - Gerenciar Animais](CdU001-Gerenciar-Animais)
+* [CdU002 - Gerenciar Remédios](CdU002-Gerenciar-Remédios)
+* [CdU003 - Gerenciar Peso do Animal](CdU003-Gerenciar-Peso-do-Animal)
+* [CdU004 - Verificar Relatórios](CdU004-Verificar-Relatórios)
+* [CdU005 - Gerenciar Medicação](CdU004-Gerenciar-Medicação)
