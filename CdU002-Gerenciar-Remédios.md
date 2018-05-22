@@ -8,9 +8,9 @@
 ## Fluxo Principal de Eventos:  
 
 P1. O usuário solicita adicionar um remédio.  
-P2. O sistema apresenta a tela de cadastro de remédio com o fomulário.
-P3. O usuário insere as informações do remédio e solicita salva-las.
-P4. O sistema salva o remédio.
+P2. O sistema apresenta a tela de cadastro de remédio com o fomulário.  
+P3. O usuário insere as informações do remédio e solicita salva-las.  
+P4. O sistema salva o remédio.  
 
 ## Fluxos Alternativos:  
 
