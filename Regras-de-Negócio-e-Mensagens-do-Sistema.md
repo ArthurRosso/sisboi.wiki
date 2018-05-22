@@ -4,11 +4,11 @@ Regras de negócio são declarações que definem ou restringem algum aspecto do
 
 ### RNG001
 
-A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações.
+A data de nascimento do animal não pode ser no futuro.
 
 ### RNG002
 
-A descrição da regra ...
+A data de validade de uma vacina não pode ser no passado.
 
 *****
 ## 2. Mensagens do Sistema
