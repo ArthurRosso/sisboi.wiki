@@ -8,8 +8,8 @@
 ## Fluxo Principal de Eventos:  
 
 P1. O usuário solicita adicionar um animal.  
-P2. O sistema apresenta a tela de cadastro de animal com o fomulário.
-P3. O usuário insere as informações do animal e solicita salva-las.
+P2. O sistema apresenta a tela de cadastro de animal com o fomulário.  
+P3. O usuário insere as informações do animal e solicita salva-las.  
 P4. O sistema salva o animal.
 
 ## Fluxos Alternativos:  
